@@ -1,16 +1,92 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Desteves77/Desteves77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Davi Esteves
 
-Here are some ideas to get you started:
+### Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Java · Kotlin · Spring · Software Engineering**
+
+</div>
+
+---
+
+## About me
+
+Backend Developer with professional experience building applications, REST APIs and integrated software systems within the Java, Kotlin and Spring ecosystem.
+
+My experience covers the software development lifecycle, from requirements analysis and business logic implementation to system integration, application security, automated testing, documentation and cloud deployment.
+
+I value technical reasoning, maintainable architecture, software quality and engineering decisions aligned with business needs. I approach technology as a means of solving real-world problems and building systems that can evolve over time.
+
+---
+
+## Technical Stack
+
+### Languages & Frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,spring" alt="Java, Kotlin and Spring" />
+</p>
+
+Java · Kotlin · Spring Boot · Spring Security
+
+### Databases & Persistence
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,hibernate" alt="PostgreSQL and Hibernate" />
+</p>
+
+PostgreSQL · SQL · Spring Data JPA · Hibernate
+
+### Infrastructure & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions" alt="Docker, Git, GitHub and GitHub Actions" />
+</p>
+
+Docker · Git · GitHub · GitHub Actions · CI/CD
+
+### Software Quality & Documentation
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" width="48" height="48" alt="JUnit" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" />
+</p>
+
+JUnit · Automated Testing · Swagger/OpenAPI
+
+---
+
+## Engineering Focus
+
+| Area | Focus |
+| :--- | :--- |
+| Backend Engineering | REST APIs, business logic and backend services |
+| Software Architecture | Separation of concerns, modularity and maintainability |
+| Application Security | Authentication, authorization and sensitive data protection |
+| System Integration | External services and communication between systems |
+| Software Quality | Automated testing, validation and error handling |
+| DevOps & Automation | Containerization, CI/CD and cloud deployment |
+
+---
+
+## Professional Development
+
+Currently deepening my knowledge in:
+
+- Software Engineering Fundamentals
+- Software Architecture
+- Distributed Systems
+- Microservices Architecture
+- Application Security
+- Cloud Computing
+
+---
+
+## Contact
+
+<p>
+  <a href="https://github.com/Desteves77?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
+  </a>
+</p>
